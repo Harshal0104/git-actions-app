@@ -7,7 +7,7 @@ app.get("/", (req, res) => {
     <html>
       <body style="font-family: sans-serif; text-align: center; margin-top: 100px;">
         <h1>Hello from EC2!</h1>
-        <p>Deployed via GitHub Actions</p>
+        <p>Updated</p>
         <p>Server time: ${new Date().toLocaleString()}</p>
       </body>
     </html>
