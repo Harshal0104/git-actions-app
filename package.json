@@ -1,5 +1,5 @@
 {
-  "name": "my-app",
+  "name": "git-actions-app",
   "version": "1.0.0",
   "description": "Simple Express app deployed via GitHub Actions",
   "main": "src/app.js",
